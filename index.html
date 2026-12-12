@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#063b2f">
+  <meta name="description" content="Тату, з днем народження! Твоя історія — наша найбільша любов.">
+  <title>Тату, з днем народження! — наша історія</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="На початок сторінки">
+      <span class="wordmark-icon" aria-hidden="true">✳</span>
+      <span>з днем народження тату!!!</span>
+    </a>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="#memories">Спогади</a>
+      <a href="#letter">Лист для тата</a>
+    </nav>
+    <button class="music-button" id="music-toggle" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span id="music-label">Увімкнути мелодію</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Сьогодні твій день, тату</p>
+        <h1>З днем народження,<br><em>наш найдорожчий!</em></h1>
+        <p class="hero-text">Це маленька подорож великими спогадами. Про тебе, про нас і про всі щасливі миті, які хочеться зберегти назавжди.</p>
+        <a class="primary-link" href="#memories">Гортай нашу історію <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Місце для вашої улюбленої сімейної фотографії">
+        <div class="hero-photo">
+          <img src="photos/01.jpg" alt="Улюблена фотографія тата">
+          <div class="photo-placeholder hero-placeholder">
+            <span class="placeholder-sparkle" aria-hidden="true">✳</span>
+            <span>Тут буде ваше<br>улюблене фото</span>
+          </div>
+        </div>
+        <div class="photo-caption"><span>Наш найкращий день</span><span class="caption-heart" aria-hidden="true">♥</span></div>
+        <span class="art-sparkle sparkle-one" aria-hidden="true">✳</span>
+        <span class="art-sparkle sparkle-two" aria-hidden="true">✦</span>
+        <span class="art-stamp" aria-hidden="true">з любов'ю<br>від твого сина</span>
+      </div>
+      <a class="scroll-hint" href="#memories"><span></span> Ще трохи нижче</a>
+    </section>
+
+    <section class="memories section-wrap" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Крізь роки — з любов'ю</p>
+        <h2>Історія, у якій<br><em>найкращий герой — ти</em></h2>
+        <p class="section-intro">Від перших пригод до найтепліших сімейних вечорів. Кожне фото — цілий світ, який ми прожили разом.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="memory memory-left">
+          <div class="memory-copy">
+            <span class="memory-number">01 <i></i> 03</span>
+            <p class="memory-era">Розділ перший</p>
+            <h3>Колись давно</h3>
+            <p>Маленький ти, великі мрії та цілий світ попереду. Звідси почалася твоя неймовірна історія.</p>
+            <span class="memory-note">Твоя перша усмішка <span aria-hidden="true">↗</span></span>
+          </div>
+          <div class="photo-grid">
+            <figure class="photo-card photo-tall">
+              <div class="photo-frame"><img src="photos/02.jpg" alt="Тато в дитинстві, фото 1" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 02</span></div><span class="photo-index">02</span></div>
+              <figcaption>Маленький мрійник</figcaption>
+            </figure>
+            <figure class="photo-card photo-offset">
+              <div class="photo-frame"><img src="photos/03.jpg" alt="Тато в дитинстві, фото 2" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 03</span></div><span class="photo-index">03</span></div>
+              <figcaption>Перші пригоди</figcaption>
+            </figure>
+            <figure class="photo-card photo-small">
+              <div class="photo-frame"><img src="photos/04.jpg" alt="Тато в дитинстві, фото 3" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 04</span></div><span class="photo-index">04</span></div>
+              <figcaption>Шкільні роки</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="memory memory-right">
+          <div class="memory-copy">
+            <span class="memory-number">04 <i></i> 07</span>
+            <p class="memory-era">Розділ другий</p>
+            <h3>Час відкриттів</h3>
+            <p>Друзі, дороги, перші великі рішення. Сміливий, щирий і вже тоді — наш майбутній супергерой.</p>
+            <span class="memory-note">Так починався твій шлях <span aria-hidden="true">↗</span></span>
+          </div>
+          <div class="photo-grid">
+            <figure class="photo-card photo-offset">
+              <div class="photo-frame"><img src="photos/05.jpg" alt="Тато в юності, фото 1" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 05</span></div><span class="photo-index">05</span></div>
+              <figcaption>Юність у русі</figcaption>
+            </figure>
+            <figure class="photo-card photo-tall">
+              <div class="photo-frame"><img src="photos/06.jpg" alt="Тато в юності, фото 2" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 06</span></div><span class="photo-index">06</span></div>
+              <figcaption>Наша велика сім'я</figcaption>
+            </figure>
+            <figure class="photo-card photo-small">
+              <div class="photo-frame"><img src="photos/07.jpg" alt="Тато в юності, фото 3" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 07</span></div><span class="photo-index">07</span></div>
+              <figcaption>Жінка яку ти кохаєш </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="memory memory-left">
+          <div class="memory-copy">
+            <span class="memory-number">08 <i></i> 11</span>
+            <p class="memory-era">Розділ третій</p>
+            <h3>Наша сімейна історія</h3>
+            <p>З'явилися нові мрії — спільні. А поруч із тобою кожен звичайний день став особливим.</p>
+            <span class="memory-note">Найкраще — бути разом <span aria-hidden="true">↗</span></span>
+          </div>
+          <div class="photo-grid">
+            <figure class="photo-card photo-tall">
+              <div class="photo-frame"><img src="photos/08.jpg" alt="Сімейне фото з татом, фото 1" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 08</span></div><span class="photo-index">08</span></div>
+              <figcaption>Наша сімейна команда</figcaption>
+            </figure>
+            <figure class="photo-card photo-offset">
+              <div class="photo-frame"><img src="photos/09.jpg" alt="Сімейне фото з татом, фото 2" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 09</span></div><span class="photo-index">09</span></div>
+              <figcaption>Наші спільні радості</figcaption>
+            </figure>
+            <figure class="photo-card photo-small">
+              <div class="photo-frame"><img src="photos/10.jpg" alt="Сімейне фото з татом, фото 3" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 10</span></div><span class="photo-index">10</span></div>
+              <figcaption>Щасливі миті разом</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="memory memory-right">
+          <div class="memory-copy">
+            <span class="memory-number">12 <i></i> 15</span>
+            <p class="memory-era">Розділ четвертий</p>
+            <h3>Історія триває</h3>
+            <p>Стільки всього попереду! Дякуємо за твою турботу, силу, гумор і за те, що ти завжди поруч.</p>
+            <span class="memory-note">Далі — тільки цікавіше <span aria-hidden="true">↗</span></span>
+          </div>
+          <div class="photo-grid">
+            <figure class="photo-card photo-offset">
+              <div class="photo-frame"><img src="photos/11.jpg" alt="Сучасне фото з татом, фото 1" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 11</span></div><span class="photo-index">11</span></div>
+              <figcaption>Роки навчання</figcaption>
+            </figure>
+            <figure class="photo-card photo-tall">
+              <div class="photo-frame"><img src="photos/12.jpg" alt="Сучасне фото тата, фото 1" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 12</span></div><span class="photo-index">12</span></div>
+              <figcaption>Сила сімейних традицій</figcaption>
+            </figure>
+            <figure class="photo-card photo-small">
+              <div class="photo-frame"><img src="photos/13.jpg" alt="Сучасне фото з татом, фото 2" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 13</span></div><span class="photo-index">13</span></div>
+              <figcaption>Спокійні вечори</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <div class="final-photos" aria-label="Ще кілька наших улюблених фотографій">
+          <figure class="photo-card">
+            <div class="photo-frame"><img src="photos/14.jpg" alt="Ще одна улюблена фотографія тата" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 14</span></div><span class="photo-index">14</span></div>
+            <figcaption>Родинні прогулянки</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-frame"><img src="photos/15.jpg" alt="Найсвіжіша фотографія тата" loading="lazy"><div class="photo-placeholder"><span class="placeholder-sparkle">✳</span><span>Додай фото 15</span></div><span class="photo-index">15</span></div>
+            <figcaption>Веселі канікули</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter" id="letter">
+      <div class="letter-inner">
+        <span class="letter-flower" aria-hidden="true">✳</span>
+        <p class="eyebrow">Від усього серця</p>
+        <h2>Тату, ти — <em>наш дім</em></h2>
+        <p class="letter-text">Дякуємо тобі за кожне «все буде добре», за міцні обійми й за відчуття, що поруч із тобою нічого не страшно. Бажаємо тобі міцного здоров'я, радості в кожному дні, здійснення найзаповітніших мрій і якомога більше приводів усміхатися.</p>
+        <p class="letter-text letter-last">Ми тебе дуже любимо. З днем народження, тату! <span aria-hidden="true">♥</span></p>
+        <div class="signature">Твоя сім'я</div>
+        <div class="letter-confetti" aria-hidden="true"><span>✦</span><span>✳</span><span>✦</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>З любов'ю, для найкращого тата у світі</span><span aria-hidden="true">♥</span><span>Ця історія триває...</span></footer>
+  <audio id="background-audio" src="music.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
